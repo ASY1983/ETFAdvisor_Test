@@ -1,0 +1,5 @@
+{
+  "name": "ETF Advisor",
+  "description": "An educational app that provides illustrative ETF recommendations based on user profiles and value investing principles. This is not financial advice.",
+  "requestFramePermissions": []
+}
